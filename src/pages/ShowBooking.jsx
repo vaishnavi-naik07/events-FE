@@ -14,7 +14,7 @@ const ShowBooking = () => {
 
   const fetchBookings = () => {
     axios
-      .get("https://events-be-wcrs.onrender.com/get")
+      .get("https://events-be-taiq.onrender.com/get")
       .then((res) => setBookings(res.data))
       .catch((err) => console.error("Error fetching bookings:", err));
   };
@@ -29,7 +29,7 @@ const ShowBooking = () => {
 
   const handleDelete = (id) => {
     axios
-      .delete(`https://events-be-wcrs.onrender.com/delete/${id}`)
+      .delete(`https://events-be-taiq.onrender.com/delete/${id}`)
       .then(() => setBookings(bookings.filter((b) => b._id !== id)))
       .catch((err) => console.error("Error deleting:", err));
   };
@@ -50,7 +50,7 @@ const ShowBooking = () => {
   const handleUpdateSubmit = (e) => {
     e.preventDefault();
     axios
-      .put(`https://events-be-wcrs.onrender.com/update/${selectedId}`, { name, event, time, phone })
+      .put(`https://events-be-taiq.onrender.com/update/${selectedId}`, { name, event, time, phone })
       .then(() => {
         fetchBookings();
         closeModal();

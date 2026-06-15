@@ -10,7 +10,7 @@ const AddBooking = () => {
 
   let handleSubmit = (e) => {
     e.preventDefault();
-    axios.post("https://events-be-wcrs.onrender.com/add", { name, event, time, phone })
+    axios.post("https://events-be-taiq.onrender.com/add", { name, event, time, phone })
       .then(() => {
         alert("Booking successful!");
         setName("");
